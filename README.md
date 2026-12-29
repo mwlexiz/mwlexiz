@@ -13,22 +13,30 @@
       <img src="./assets/brain.png" alt="Brain" width="250" />
     </td>
     <td valign="top">
-      <h3>Hey there! I'm Mayank</h3>
-      <p>I'm a computer science student diving deep into software development.</p>
-      <p>By day, I'm mastering data structures and algorithms, and writing code in Python, C, and C++.</p>
-      <p>When I'm not building web applications, you can usually find me solving a 3x3 Rubik's cube or tracking the latest IPL match stats.</p>
+      <h3>Hey there! I'm Soi Fon</h3>
+      <p>Offensive security researcher focused on penetration testing, API data extraction, network check engines, and low-level tooling/malware development.</p>
+      <p>I spend most of my time reversing protocols, auditing attack surfaces, and writing high-throughput automation across systems and web stacks.</p>
+      <p>Outside of main projects, I run authorized target checks, stress-test edge logic, and look for bypasses or data-exposure flaws just to see how well defenses hold.</p>
       <p><strong>⚙️ Tech Stack:</strong></p>
       <p>
-        <img src="https://img.shields.io/badge/PYTHON-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/C-1D4ED8?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-        <img src="https://img.shields.io/badge/C++-1E3A8A?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Java-18181B?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/C-18181B?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+        <img src="https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+        <img src="https://img.shields.io/badge/C++-18181B?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      </p>
+      <p><strong>🛡️ Focus &amp; Tooling:</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Pentesting-111113?style=for-the-badge" alt="Pentesting" />
+        <img src="https://img.shields.io/badge/API%20Scraping-111113?style=for-the-badge" alt="API Scraping" />
+        <img src="https://img.shields.io/badge/Network%20Check%20Engine-111113?style=for-the-badge" alt="Network Check Engine" />
+        <img src="https://img.shields.io/badge/Malware%20Dev-111113?style=for-the-badge" alt="Malware Dev" />
       </p>
     </td>
   </tr>
 </table>
-
-<br />
-
 
 ## 🔗 Connect
 
