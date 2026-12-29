@@ -9,7 +9,7 @@
 
 <table>
   <tr>
-    <td width="220" align="center" valign="top">
+    <td width="200" align="center" valign="top">
       <img src="./assets/brain.png" alt="Brain" width="200" />
     </td>
     <td valign="top">
