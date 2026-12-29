@@ -10,7 +10,7 @@
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="./assets/brain.png" alt="Soi Fon" width="190" />
+      <img src="./assets/brain.png" alt="Soi Fon" width="300" />
     </td>
     <td valign="middle">
       <h3>Hey there! I'm Soi Fon</h3>
