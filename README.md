@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="Banner" width="100%" />
+  <img src="./assets/1.png" alt="Banner" width="100%" />
   <h1>Im Soi Fon</h1>
 </div>
 
@@ -10,7 +10,7 @@
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="./assets/brain.png" alt="Soi Fon" width="300" />
+      <img src="./assets/2.png" alt="Soi Fon" width="300" />
     </td>
     <td valign="middle">
       <h3>Hey there! I'm Soi Fon</h3>
