@@ -9,8 +9,8 @@
 
 <table>
   <tr>
-    <td width="200" align="center" valign="top">
-      <img src="./assets/brain.png" alt="Brain" width="200" />
+    <td width="250" align="center" valign="top">
+      <img src="./assets/brain.png" alt="Brain" width="250" />
     </td>
     <td valign="top">
       <h3>Hey there! I'm Mayank</h3>
