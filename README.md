@@ -9,12 +9,10 @@
 
 <table>
   <tr>
-      <td width="260" align="center" valign="middle">
-      <br />
-      <img src="./assets/brain.png" alt="Soi Fon" width="230" />
-      <br />
+    <td align="center" valign="middle">
+      <img src="./assets/brain.png" alt="Soi Fon" width="190" />
     </td>
-    <td valign="top">
+    <td valign="middle">
       <h3>Hey there! I'm Soi Fon</h3>
       <p>Offensive security researcher focused on penetration testing, API data extraction, network check engines, and low-level tooling/malware development.</p>
       <p>I spend most of my time reversing protocols, auditing attack surfaces, and writing high-throughput automation across systems and web stacks.</p>
