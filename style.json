@@ -1,0 +1,10 @@
+{
+  "color": {
+    "--bgColor-overlay": "rgba(14, 26, 51, 0)",
+    "--bgColor-header": "rgba(14, 26, 51, 1)",
+    "--fgColor-default": "rgba(240, 246, 252, 1)",
+    "--bgColor-default": "rgba(13, 17, 23, 0)",
+    "--bgColor-muted": "rgba(21, 27, 35, 0)",
+    "--bgColor-inset": "rgba(1, 4, 9, 0)"
+  }
+}
