@@ -16,8 +16,6 @@
       <h3>Hey there! I'm Soi Fon</h3>
       <p>Offensive security researcher focused on penetration testing, API data extraction, network check engines, and low-level tooling/malware development.</p>
       <p>I spend most of my time reversing protocols, auditing attack surfaces, and writing high-throughput automation across systems and web stacks.</p>
-      <p>Outside of main projects, I run authorized target checks, stress-test edge logic, and look for bypasses or data-exposure flaws just to see how well defenses hold.</p>
-      <p><strong>Tech Stack:</strong></p>
       <p>
         <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Java-18181B?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
