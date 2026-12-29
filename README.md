@@ -58,20 +58,11 @@
 ## 🔗 Connect
 
 <div align="center">
-  <a href="https://github.com/mayankrajput00">
+  <a href="https://github.com/mwlexiz">
     <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LINKEDIN-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/johnhonks">
-    <img src="https://img.shields.io/badge/X-1F2937?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="mailto:example@proton.me">
-    <img src="https://img.shields.io/badge/PROTONMAIL-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="ProtonMail" />
-  </a>
-  <a href="mailto:example@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  <a href="https://discord.com/users/190024348185133057">
+    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </div>
 
