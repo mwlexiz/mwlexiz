@@ -29,31 +29,6 @@
 
 <br />
 
-## 🔗 Top Projects (built to avoid manual labor)
-
-<table>
-  <tr>
-    <td valign="middle">
-      <ul>
-        <li>
-          <a href="https://github.com/mayankrajput00/citycare-hospital"><strong>CITYCARE</strong></a>
-          Secure user login and backend validation, because some code needs to self-destruct gracefully.
-        </li>
-      </ul>
-      <ul>
-        <li>
-          <a href="https://github.com/mayankrajput00/words-of-god"><strong>WORDS OF GOD</strong></a>
-          A collection of Python scripts that run purely on faith, caffeine, and a lot of print statements.
-        </li>
-      </ul>
-    </td>
-    <td width="120" align="center" valign="middle">
-      <img src="./assets/laptop.png" alt="Laptop" width="100" />
-    </td>
-  </tr>
-</table>
-
-<br />
 
 ## 🔗 Connect
 
