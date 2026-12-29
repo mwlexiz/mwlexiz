@@ -9,8 +9,10 @@
 
 <table>
   <tr>
-    <td width="250" align="center" valign="top">
-      <img src="./assets/brain.png" alt="Brain" width="250" />
+      <td width="260" align="center" valign="middle">
+      <br />
+      <img src="./assets/brain.png" alt="Soi Fon" width="230" />
+      <br />
     </td>
     <td valign="top">
       <h3>Hey there! I'm Soi Fon</h3>
