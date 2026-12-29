@@ -1,11 +1,11 @@
 <div align="center">
   <img src="./assets/banner.png" alt="Banner" width="100%" />
-  <h1>Namaste 👋 I'm Mayank</h1>
+  <h1>Im Soi Fon</h1>
 </div>
 
 <br />
 
-## 🔗 Know About Me
+## About Me
 
 <table>
   <tr>
@@ -38,7 +38,7 @@
   </tr>
 </table>
 
-## 🔗 Connect
+## Connect
 
 <div align="center">
   <a href="https://github.com/mwlexiz">
