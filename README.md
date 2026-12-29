@@ -49,14 +49,8 @@
 
 <br />
 
-> Code is never finished. It only becomes slightly less terrible over time.
+> 茜はずっと俺の心の中にいる。死ぬまで彼女のことを忘れない。
 >
-> Every commit I make is essentially just a small, desperate apology to my future self. Someday I will return to this codebase, look at the spaghetti I've written, and wonder who let me anywhere near a keyboard.
-
+> do you know why snow is white?
 <br />
 
-## 🔗 Contribution
-
-<div align="center">
-  <img src="./assets/contribution-graph.png" alt="Contribution Graph" width="100%" />
-</div>
